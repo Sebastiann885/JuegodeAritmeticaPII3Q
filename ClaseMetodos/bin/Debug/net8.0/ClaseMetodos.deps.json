@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ClaseMetodos/1.0.0": {
+        "runtime": {
+          "ClaseMetodos.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ClaseMetodos/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

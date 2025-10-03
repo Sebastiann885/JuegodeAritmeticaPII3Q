@@ -1,0 +1,15 @@
+C:\Users\Justin Padilla\Source\Repos\Juego-Aritmetica-en-Csharp\ClaseMetodos\bin\Debug\net8.0\ClaseMetodos.exe
+C:\Users\Justin Padilla\Source\Repos\Juego-Aritmetica-en-Csharp\ClaseMetodos\bin\Debug\net8.0\ClaseMetodos.deps.json
+C:\Users\Justin Padilla\Source\Repos\Juego-Aritmetica-en-Csharp\ClaseMetodos\bin\Debug\net8.0\ClaseMetodos.runtimeconfig.json
+C:\Users\Justin Padilla\Source\Repos\Juego-Aritmetica-en-Csharp\ClaseMetodos\bin\Debug\net8.0\ClaseMetodos.dll
+C:\Users\Justin Padilla\Source\Repos\Juego-Aritmetica-en-Csharp\ClaseMetodos\bin\Debug\net8.0\ClaseMetodos.pdb
+C:\Users\Justin Padilla\Source\Repos\Juego-Aritmetica-en-Csharp\ClaseMetodos\obj\Debug\net8.0\ClaseMetodos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Justin Padilla\Source\Repos\Juego-Aritmetica-en-Csharp\ClaseMetodos\obj\Debug\net8.0\ClaseMetodos.AssemblyInfoInputs.cache
+C:\Users\Justin Padilla\Source\Repos\Juego-Aritmetica-en-Csharp\ClaseMetodos\obj\Debug\net8.0\ClaseMetodos.AssemblyInfo.cs
+C:\Users\Justin Padilla\Source\Repos\Juego-Aritmetica-en-Csharp\ClaseMetodos\obj\Debug\net8.0\ClaseMetodos.csproj.CoreCompileInputs.cache
+C:\Users\Justin Padilla\Source\Repos\Juego-Aritmetica-en-Csharp\ClaseMetodos\obj\Debug\net8.0\ClaseMetodos.sourcelink.json
+C:\Users\Justin Padilla\Source\Repos\Juego-Aritmetica-en-Csharp\ClaseMetodos\obj\Debug\net8.0\ClaseMetodos.dll
+C:\Users\Justin Padilla\Source\Repos\Juego-Aritmetica-en-Csharp\ClaseMetodos\obj\Debug\net8.0\refint\ClaseMetodos.dll
+C:\Users\Justin Padilla\Source\Repos\Juego-Aritmetica-en-Csharp\ClaseMetodos\obj\Debug\net8.0\ClaseMetodos.pdb
+C:\Users\Justin Padilla\Source\Repos\Juego-Aritmetica-en-Csharp\ClaseMetodos\obj\Debug\net8.0\ClaseMetodos.genruntimeconfig.cache
+C:\Users\Justin Padilla\Source\Repos\Juego-Aritmetica-en-Csharp\ClaseMetodos\obj\Debug\net8.0\ref\ClaseMetodos.dll
